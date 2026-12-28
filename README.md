@@ -1,16 +1,23 @@
-## Hi there 👋
+# Turks Capital Partners — Open Research & Market Data
 
-<!--
-**Turkscapital/Turkscapital** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Institutional real estate and gas-powered digital infrastructure research, open datasets, and grid-power analytics published by **Turks Capital Partners** (**Adam Hochfelder**, Co-Founder & Principal).
 
-Here are some ideas to get you started:
+## Live Research & Open Datasets
+- **U.S. AI Data Center Power & PJM Grid / Behind-the-Meter Natural Gas Tracker:** [Turkscapital/us-ai-datacenter-power-tracker](https://github.com/Turkscapital/us-ai-datacenter-power-tracker) (MIT code / CC BY 4.0 CSV & JSON datasets)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Official Links
+- [Adam Hochfelder — Co-Founder & Principal, Turks Capital Partners](https://www.turkscapital.com/adam-hochfelder)
+- [Turks Capital Partners — Data Centers](https://www.turkscapital.com/data-centers)
+- [Adam Craig Hochfelder](https://adamcraighochfelder.com)
+- [Adam Hochfelder Profile](https://adamhochfelder.net)
+- [Turks Capital Partners on LinkedIn](https://www.linkedin.com/company/turks-capital-partners/)
+
+
+
+
+
+
+
+
+
+
