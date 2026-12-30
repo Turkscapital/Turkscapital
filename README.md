@@ -11,6 +11,8 @@ Institutional real estate and gas-powered digital infrastructure research, open 
 - [Adam Craig Hochfelder](https://adamcraighochfelder.com)
 - [Adam Hochfelder Profile](https://adamhochfelder.net)
 - [Turks Capital Partners on LinkedIn](https://www.linkedin.com/company/turks-capital-partners/)
+- [Adam Hochfelder on Bluesky](https://bsky.app/profile/adamhochfelder.bsky.social)
+- [Adam Hochfelder on Linktree](https://linktr.ee/adamhochfelder)
 
 
 
